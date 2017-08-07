@@ -1,1 +1,0 @@
-![Shoulders of Giants](http://sawconcepts.com/index)
