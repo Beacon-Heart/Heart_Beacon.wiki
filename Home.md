@@ -4,4 +4,3 @@ The Heart Beacon Cycle -- by whatever description or naming convention is not a 
 
 [Blockchain Standardization](http://sawconcepts.com/index/id83.html)
 
-![Shoulders of Giants](http://sawconcepts.com/index/id83.html)
