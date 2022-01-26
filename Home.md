@@ -1,6 +1,6 @@
 Welcome to the Heart_Beacon wiki!
 
-The Heart Beacon Cycle -- by whatever description or naming convention is not a new idea. Re-use of Battlefield Digitization / Network Centric Operations research for First Response was conceived by the German Military in the early 2000's. 
+The Heart Beacon Cycle -- by whatever description or naming convention is not a new idea. Re-use of Battlefield Digitization / Network Centric Operations research for OOTW Operations Other Than War (Humanitarian assistance First Response) was conceived by the German Military in the early 2000's. 
 
 TITLE: Adaptive Procedural Template: Use Case: GDP index based currency for the programmable economy
 
